@@ -1,3 +1,8 @@
+# version 0.99
+* Updated ToRun_ container list to utilize unique_ptr
+* Updated Completed_ container list to utilize unique_ptr
+This version officially removes all raw pointer usage. It is now 100% smart pointer compliant.
+
 # version 0.98
 * Fixed: A missed edge case where getInput() will not remind the user of the number of tasks remaining that he/she can execute if the user's input goes out of range instead of just being invalid.
 
